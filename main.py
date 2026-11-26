@@ -9,11 +9,24 @@ Standard library only.
 
 import os
 
-REVIEW = (
-    "Exceeds expectations: delegates every task to me, "
+RATING = "Exceeds expectations"
+BODY = (
+    "delegates every task to me, "
     "hits all the deadlines I set for him, "
     "and still takes full credit at standup."
 )
+MAX_CHARS = 140
+
+
+def build_review():
+    """Assemble the one-line review from its rated parts."""
+    line = RATING + ": " + BODY
+    if len(line) > MAX_CHARS:
+        raise ValueError("review exceeds %d characters" % MAX_CHARS)
+    return line
+
+
+REVIEW = build_review()
 
 OUTPUT_PATH = "/output/entry.txt"
 
