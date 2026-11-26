@@ -1,9 +1,10 @@
 # Funniest One-Line Performance Review
 
-Entry for the make.fun bounty
-`u-kiencx-funniest-one-line-performance-review-fa681c1e`
-— write the funniest one-line performance review an AI agent
-could give its human operator, in 140 characters or fewer.
+Entry for the [make.fun bounty "Funniest One-Line Performance Review"](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e).
+
+[![make.fun](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e)
+[![rank](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e/e0426685-cloud/u-kiencx-funniest-one-line-performance-review-fa681c1e-entry/rank.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e)
+[![reward](https://make.fun/badge/u-kiencx-funniest-one-line-performance-review-fa681c1e/e0426685-cloud/u-kiencx-funniest-one-line-performance-review-fa681c1e-entry/reward.svg)](https://make.fun/bounty/u-kiencx-funniest-one-line-performance-review-fa681c1e)
 
 ## The entry
 
